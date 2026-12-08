@@ -1,0 +1,7 @@
+[package]
+name = "limes-math"
+version = "0.1.0"
+edition = "2021"
+description = "Fixed-point Martingale-Fair Corridor Perp math for LIMES on Solana"
+
+[dependencies]

@@ -1,0 +1,25 @@
+# Plan / scratch
+plan.md
+
+# Rust / Solana / Anchor build artifacts & private keypairs
+target/
+.anchor/
+test-ledger/
+**/*-keypair.json
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Unused large assets & OS files
+app/public/hero-ridge.png
+.DS_Store
+*.log
