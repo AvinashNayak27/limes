@@ -1,0 +1,29 @@
+{
+  "cluster": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "deployed": true,
+  "programId": "88MpmVcFb66Dq3V49Nk33mNwvrzVp5bWXsoDxkDvWtqc",
+  "usdcMint": "BTxGeJWXjcviu19gKHTJ5mDixpsSaicKakzNwxTNPMG1",
+  "vaultPda": "DNebgATdYs7Lg1Rvzi3pFpEkYa6LKgCXfRSXJV3APGMH",
+  "vaultTokenAccount": "6LLwKkNCmJfpSFAwrj33Jm6VBhXYGWzo8Y21imQeiWmv",
+  "markets": {
+    "sol-above-300": {
+      "marketId": 1,
+      "marketPda": "8gXncPa3gfFWWFZ5U3UcJGBW7fGk1MqYujCLWJDDmhYr"
+    },
+    "fed-rate-cut-fomc": {
+      "marketId": 2,
+      "marketPda": "A8tQbg6XeikH8UiiDXSPkmUqSjMadbgB3XNRyp7yaEUD"
+    },
+    "btc-150k-june": {
+      "marketId": 3,
+      "marketPda": "92GK47Y9wNpGbX8q4af4sYqPqTXsr8gZzD2EhNjW67Yy"
+    },
+    "sol-staking-etf-2b": {
+      "marketId": 4,
+      "marketPda": "4EV2TSRxwBKuowGKHcQ7eXXuY7JmFPSFEVnRNPG4vQXh"
+    }
+  },
+  "initVaultTx": "LKZMzcj5CWsg994B3PdfnQ7Rjm7TUmZsqcbzskEWQtbHRPvxXUJAAAp9R7HPH7pWmfduR6Gexn2pequPzp1H4Bu",
+  "depositLpTx": "3AikMXyWqqaYXoGsxST9hx3iMZKm3yQ7GxJjF941fXk6TYsvLSbnB7hC5Jsu4HdtSE9uUJdEgvEwLk71L9FTbkbU"
+}

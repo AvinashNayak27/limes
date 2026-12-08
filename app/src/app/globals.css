@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ridge Editorial Design System Tokens (from STYLE.md) */
+:root {
+  --accent-orange: oklch(69% 0.185 40);
+  --accent-orange-bright: #f47920;
+  --accent-orange-soft: #f49565;
+  --pulse-orange: #f76b1580;
+  --accent-blue: oklch(68% 0.17 230);
+  --cta-blue: #0090ff;
+  --pulse-blue: #0090ff80;
+  --accent-lime: oklch(88% 0.2 128);
+  --accent-mint: #34d0b4;
+  --accent-teal: oklch(51% 0.09 171);
+  --accent-violet: #9d8bff;
+  --accent-red: #f05252;
+  --scrim: oklch(0% 0 0 / 0.4);
+
+  --radius-full: 9999px;
+  --radius-lg: 20px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-chip: 6px;
+
+  --font-display: "Cormorant Garamond", Georgia, ui-serif, serif;
+  --font-sans: "Outfit", Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #0f0d0d;
+  --fg: #ffffff;
+  --surface: #141313;
+  --surface-raised: #1b1b1b;
+  --surface-elevated: #232223;
+  --muted: #141414;
+  --muted-fg: #aaa8a6;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --primary: #ffffff;
+  --primary-fg: #000000;
+  --glass-bg: rgba(15, 13, 13, 0.72);
+  --frame-card-bg: rgba(255, 255, 255, 0.025);
+  --frame-card-border: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="light"] {
+  --bg: #ffffff;
+  --fg: #000000;
+  --surface: #f9f9f9;
+  --surface-raised: #f1f1f1;
+  --surface-elevated: #ececec;
+  --muted: #f3f3f3;
+  --muted-fg: #555555;
+  --border: rgba(0, 0, 0, 0.1);
+  --border-strong: rgba(0, 0, 0, 0.18);
+  --primary: #000000;
+  --primary-fg: #ffffff;
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --frame-card-bg: rgba(0, 0, 0, 0.02);
+  --frame-card-border: rgba(0, 0, 0, 0.09);
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #675344;
+  color: #ffffff;
+}
+
+.font-editorial {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 300;
+  letter-spacing: -0.045em;
+}
+
+.font-mono-label {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+.glass-chrome {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: var(--glass-bg);
+}
+
+.eyebrow {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: 0.095em;
+  text-transform: uppercase;
+}
+
+@keyframes pulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(246, 106, 52, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 6px transparent;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+.pulse-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background-color: #f66a34;
+  animation: pulseRing 3s ease-out infinite;
+}
+
+input[type="range"] {
+  accent-color: var(--cta-blue);
+}
